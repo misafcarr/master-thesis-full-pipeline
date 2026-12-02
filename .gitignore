@@ -1,0 +1,17 @@
+# Data is not part of this repository.
+# WSJ article text is licensed through Factiva / Dow Jones, and the regime
+# classification file belongs to the Baele and Bekaert (2025) working paper.
+*.rds
+*.RData
+*.xlsx
+*.csv
+data/
+
+# Credentials (never commit a real API key)
+.Renviron
+.env
+
+# R and system files
+.Rhistory
+.Rproj.user/
+.DS_Store
