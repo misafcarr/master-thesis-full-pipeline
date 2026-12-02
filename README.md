@@ -1,5 +1,7 @@
 # Reading the Journal: LLM and Dictionary Sentiment Across Stock Market Regimes
 
+**Full presentation slides:** [thesis_presentation.pdf](thesis_presentation.pdf)
+
 Full R pipeline behind my MSc Finance thesis (Tilburg University, Data Science Applications track, August 2026), supervised by Prof. Lieven Baele.
 
 **The question.** Do large language models read the tone of financial news better than the standard finance dictionary, and does any gain come from model size or from prompt design?
