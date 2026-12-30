@@ -4,9 +4,9 @@
 
 Full R pipeline behind my MSc Finance thesis (Tilburg University, Data Science Applications track, August 2026), supervised by Prof. Lieven Baele.
 
-**The question.** Do large language models read the tone of financial news better than the standard finance dictionary, and does any gain come from model size or from prompt design?
+**The question.** Do large language models capture the sentiment of financial news across market cycle regimes better than the standard finance dictionary, and does model size or prompt design drive any improvement?
 
-**The design.** 11,817 Wall Street Journal articles (January 2016 to February 2024) are scored by seven sentiment measures: the Loughran-McDonald (LM) tone measure and six LLM configurations (Qwen3-32B and Qwen3-235B, each under three prompts). Daily average sentiment is then regressed on the market regime of the day, using the six regimes of Baele and Bekaert (2025): up, risk-on and correction inside the bull phase; down, crash and recovery inside the bear phase. Two phases, six environments.
+**The design.** 11,817 Wall Street Journal articles (January 2016 to February 2024) are scored by seven sentiment measures: the Loughran-McDonald (LM) tone measure and six LLM configurations (Qwen3-32B and Qwen3-235B, each under three prompts). Daily average sentiment is then regressed on the market regime of the day, using the six regimes of Baele and Bekaert (2025): up, risk-on, and correction inside the bull phase, and down, crash, and recovery inside the bear phase. Two phases, six environments. The better measure is the one whose variation the regimes explain more of (R²) and whose coefficients separate the regimes more clearly.
 
 ## Main findings
 
